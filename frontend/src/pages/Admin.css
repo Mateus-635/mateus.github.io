@@ -1,0 +1,127 @@
+.admin-page {
+  flex: 1;
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: var(--spacing-md);
+  text-align: left;
+}
+
+.admin-form {
+  background: var(--color-bg-secondary);
+  border: var(--border-pixel);
+  padding: var(--spacing-md);
+  margin: var(--spacing-md) 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-form label {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin-top: var(--spacing-xs);
+}
+
+.admin-form input,
+.admin-form select,
+.admin-form textarea {
+  background: var(--color-bg-primary);
+  border: 2px solid var(--color-text-muted);
+  color: var(--color-text-primary);
+  padding: 8px;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  margin-top: 4px;
+  resize: vertical;
+}
+
+.admin-form input:focus,
+.admin-form select:focus,
+.admin-form textarea:focus {
+  outline: none;
+  border-color: var(--color-megaman-light);
+}
+
+.admin-form-botoes {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+}
+
+.admin-form-botoes button {
+  padding: 10px 18px;
+  background: var(--color-megaman-blue);
+  color: var(--color-text-primary);
+  border: var(--border-pixel);
+  font-family: var(--font-header);
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.admin-form-botoes button:hover {
+  background: var(--color-megaman-light);
+  color: var(--color-bg-primary);
+}
+
+.admin-fotos-atuais {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+  margin-top: 4px;
+}
+
+.admin-fotos-atuais img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border: 2px solid var(--color-text-muted);
+}
+
+.admin-dica {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  font-style: italic;
+  margin-top: 4px;
+}
+
+.admin-erro {
+  color: var(--color-boss-red);
+  font-size: 0.85rem;
+  margin-top: var(--spacing-sm);
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: var(--spacing-lg);
+}
+
+.admin-table th,
+.admin-table td {
+  border: 1px solid var(--color-text-muted);
+  padding: 8px 10px;
+  text-align: left;
+  font-size: 0.85rem;
+}
+
+.admin-table th {
+  background: var(--color-bg-secondary);
+  color: var(--color-megaman-light);
+  font-family: var(--font-header);
+  font-size: 0.65rem;
+}
+
+.admin-table button {
+  background: none;
+  border: 1px solid var(--color-text-muted);
+  color: var(--color-text-primary);
+  padding: 4px 10px;
+  margin-right: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.admin-table button:hover {
+  border-color: var(--color-megaman-light);
+  color: var(--color-megaman-light);
+}
