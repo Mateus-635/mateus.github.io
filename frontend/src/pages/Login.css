@@ -1,0 +1,74 @@
+.login-page {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-md);
+  background-image: url("/Background_Login.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 320px;
+  background: var(--color-bg-secondary);
+  border: var(--border-pixel);
+  padding: var(--spacing-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.login-form h1 {
+  font-size: 1.1rem;
+  text-align: center;
+  margin-bottom: var(--spacing-sm);
+}
+
+.login-form label {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.login-form input {
+  background: var(--color-bg-primary);
+  border: 2px solid var(--color-text-muted);
+  color: var(--color-text-primary);
+  padding: 8px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  margin-bottom: var(--spacing-xs);
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: var(--color-megaman-light);
+}
+
+.login-form button {
+  margin-top: var(--spacing-sm);
+  padding: 10px;
+  background: var(--color-megaman-blue);
+  color: var(--color-text-primary);
+  border: var(--border-pixel);
+  font-family: var(--font-header);
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.login-form button:hover:not(:disabled) {
+  background: var(--color-megaman-light);
+  color: var(--color-bg-primary);
+}
+
+.login-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-erro {
+  color: var(--color-boss-red);
+  font-size: 0.85rem;
+}
