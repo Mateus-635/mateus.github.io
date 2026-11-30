@@ -1,0 +1,45 @@
+.admin-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--color-bg-secondary);
+  padding: 15px 30px;
+  color: var(--color-text-primary);
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nav-logo {
+  font-family: var(--font-header);
+  font-size: 1rem;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-item {
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.nav-item:hover {
+  color: var(--color-megaman-light);
+}
+
+.nav-logout {
+  color: var(--color-boss-red);
+}
+
+.nav-logout:hover {
+  color: var(--color-energy-yellow);
+}

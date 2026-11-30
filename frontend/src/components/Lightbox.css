@@ -1,0 +1,128 @@
+.lightbox {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 8, 24, 0.95);
+  animation: lightbox-entrada 0.15s ease-out;
+}
+
+@keyframes lightbox-entrada {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.lightbox_imagem {
+  max-width: 92vw;
+  max-height: 84vh;
+  object-fit: contain;
+  background: #000;
+  border: 2px solid var(--color-text-primary);
+  user-select: none;
+}
+
+.lightbox_botao {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  background: var(--color-bg-secondary);
+  color: var(--color-text-primary);
+  border: var(--border-pixel);
+  cursor: pointer;
+}
+
+.lightbox_botao:hover,
+.lightbox_botao:focus-visible {
+  color: var(--color-megaman-light);
+  border-color: var(--color-megaman-light);
+  box-shadow: var(--shadow-buster);
+  outline: none;
+}
+
+.lightbox_botao svg {
+  width: 28px;
+  height: 28px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+}
+
+.lightbox_fechar {
+  top: 16px;
+  right: 16px;
+}
+
+.lightbox_seta {
+  top: 50%;
+  margin-top: -28px;
+}
+
+.lightbox_seta--esquerda {
+  left: 16px;
+}
+
+.lightbox_seta--direita {
+  right: 16px;
+}
+
+.lightbox_contador {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 18px;
+  text-align: center;
+  font-family: var(--font-header);
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+  color: var(--color-text-primary);
+}
+
+@media (max-width: 640px) {
+  .lightbox_botao {
+    width: 44px;
+    height: 44px;
+  }
+
+  .lightbox_seta {
+    margin-top: -22px;
+  }
+
+  .lightbox_fechar {
+    top: 10px;
+    right: 10px;
+  }
+
+  .lightbox_seta--esquerda {
+    left: 8px;
+  }
+
+  .lightbox_seta--direita {
+    right: 8px;
+  }
+
+  .lightbox_imagem {
+    max-width: 100vw;
+    max-height: 78vh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lightbox {
+    animation: none;
+  }
+}
